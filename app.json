@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Amőba",
+    "slug": "amoba-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.balazsbalint.amoba",
+      "versionCode": 1
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}
